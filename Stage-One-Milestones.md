@@ -1,7 +1,7 @@
 ## Milestone 1 (2017-10-16 at latest)
 
 * [ ] Reading Environment: basic (no parallel texts) with pagination and text controls
-* [ ] Home Page: placeholder (just to enable temporary nav to other parts)
+* [X] Home Page: placeholder (just to enable temporary nav to other parts)
 * [X] Basic user account management (signup, login, password reset, settings, nav menu)
 * [ ] Profile page: placeholders for content
 
