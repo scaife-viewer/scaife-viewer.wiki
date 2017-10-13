@@ -9,6 +9,7 @@
 * textpart visualisation prototype in left margin (on hover)
 * internal rewrite of chunking and TOC API
 * textpart visualisation now clickable to zoom into sub-parts
+* made CTS URN clickable to get straight to XML
 * ...
 
 ## Week 1
