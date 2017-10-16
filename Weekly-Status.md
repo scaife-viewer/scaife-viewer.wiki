@@ -10,7 +10,12 @@
 * internal rewrite of chunking and TOC API
 * textpart visualisation now clickable to zoom into sub-parts
 * made CTS URN clickable to get straight to XML
-* ...
+* added Recent Changes to homepage
+* reading history logging
+* added Recently Read widget
+* sidebars now scroll independently
+* tweaked page break style
+* tweaked line heights
 
 ## Week 1
 
