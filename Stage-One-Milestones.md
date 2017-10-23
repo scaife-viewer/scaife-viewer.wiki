@@ -7,7 +7,9 @@
 
 ## Milestone 2 (2017-10-30 at latest)
 
-* [ ] Reading Environment: progress bar, bookmarking, printing
+* [ ] Reading Environment: progress bar
+* [ ] Reading Environment: bookmarking
+* [X] Reading Environment: printing
 * [ ] Widgets: framework (no actual working widgets yet beyond simple prototype)
 
 ## Milestone 3 (2017-11-13 at latest)
