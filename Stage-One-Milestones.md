@@ -13,7 +13,7 @@
 ## Milestone 3 (2017-11-13 at latest)
 
 * [ ] Home Page: collection browsing and stats
-* [ ] Reading Environment: side-by-side reading
+* [X] Reading Environment: side-by-side reading
 * [ ] Widgets: Highlighting, notes, references, translations
 
 ## Milestone 4 (2017-11-27 at latest)
