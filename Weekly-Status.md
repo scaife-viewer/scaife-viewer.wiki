@@ -1,3 +1,18 @@
+## Week 4
+
+* parallel version reading side-by-side
+* highly experimental image viewing
+
+## Week 3
+
+* human-readable passage reference included in heading
+* CHILDREN widget in lefthand sidebar
+* custom print media stylesheet
+* library pages now work in Firefox
+* PASSAGE REFERENCE widget in lefthand sidebar to jump to any passage in work
+* fixed word spacing issue with Hebrew when individual words are marked up with `<w>`
+* improved typography in Hafez
+
 ## Week 2
 
 * local storage for persisting sidebar and text size state
