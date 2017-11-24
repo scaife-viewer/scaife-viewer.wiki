@@ -7,3 +7,4 @@ I think core functionality will be very simple to build (good weekend hack proje
 
 * https://www.w3.org/TR/annotation-model/
 * https://www.w3.org/TR/annotation-protocol/
+* https://www.w3.org/TR/annotation-vocab/
