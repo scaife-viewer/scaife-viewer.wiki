@@ -2,3 +2,5 @@
 * provides an API to query these citations
 * could offer reference parsing (using libraries like Matteo's) as part of the service
 * can likely be based on existing annotation standards
+
+I think core functionality will be very simple to build (good weekend hack project) but the complexity will come in adding security, management, etc.
