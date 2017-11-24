@@ -7,7 +7,7 @@
 
 I think core functionality will be very simple to build (good weekend hack project) but the complexity will come in adding security, management, etc.
 
-More application specific stuff could be:
+More application-specific stuff could be:
 * offer reference parsing (using libraries like Matteo's) as part of the service
 * understand things like CTS passage ranges
 * be able to map alternative referencing schemes to each other
