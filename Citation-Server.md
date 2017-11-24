@@ -4,3 +4,5 @@
 * can likely be based on existing annotation standards
 
 I think core functionality will be very simple to build (good weekend hack project) but the complexity will come in adding security, management, etc.
+
+* https://www.w3.org/TR/annotation-model/
