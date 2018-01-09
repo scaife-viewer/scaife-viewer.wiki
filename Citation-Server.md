@@ -1,1 +1,0 @@
-now see https://github.com/eldarion-client/DeepCitation
