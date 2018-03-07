@@ -9,7 +9,7 @@ The goal is for the Scaife Viewer to support a localisable user interface so we'
 
 Separately, if you had experience with Django or Vue.js I18N, we'd love help on furthering the internationalisation of the code ready for translation. 
 
-## Improving Accessibility
+## Improved Accessibility
 
 We want to ensure assistive technologies can be used with the site and that there are no exclusive barriers to interacting with the site functionality.
 
