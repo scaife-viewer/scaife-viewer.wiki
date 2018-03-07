@@ -1,5 +1,5 @@
 
-## Create and Improve Texts
+## New and Improved Texts
 
 Contribute to projects such as the [Open Greek and Latin Project](https://github.com/OpenGreekAndLatin) to increase the range of openly-available texts available for the Scaife Viewer.
 
