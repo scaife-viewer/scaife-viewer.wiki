@@ -15,7 +15,7 @@ If you have experience with Elastic Search, we'd love your contribution in impro
 
 ## XSLT
 
-We use XSLT to transform TEI EpiDoc XML into HTML and Vue.JS components within the reading environment. We'd definitely like to see some richer capabilities there.
+We use XSLT to transform TEI EpiDoc XML into HTML and Vue.JS components within the reading environment. We'd definitely like to see some richer capabilities there, especially as there is often rich markup in the XML that we're not currently conveying in the reader.
 
 ## New Widgets
 
