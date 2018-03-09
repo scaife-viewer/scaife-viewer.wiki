@@ -1,4 +1,10 @@
 
+Look at the **Issues**, especially ones marked `good first issue`.
+
+Also join our Slack worksapce at: <https://perseus-slack.us1.eldarioncloud.com/>
+
+Here are some general ideas of ways to contribute beyond specific issues...
+
 ## New and Improved Texts
 
 Contribute to projects such as the [Open Greek and Latin Project](https://github.com/OpenGreekAndLatin) to increase the range of openly-available texts available for the Scaife Viewer.
@@ -28,4 +34,3 @@ We use XSLT to transform TEI EpiDoc XML into HTML and Vue.JS components within t
 ## New Widgets
 
 We're looking to build an ecosystem of Vue.JS-based widgets that can be incorporated into the reading environment. These may include widgets that interact with external APIs to provide additional information about texts, or widgets that provide visualisations of the data we already have.
-
