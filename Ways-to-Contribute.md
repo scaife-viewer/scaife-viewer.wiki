@@ -1,5 +1,5 @@
 
-Look at the **Issues**, especially ones marked `good first issue`.
+Look at the **Issues**, especially ones marked [good first issue](https://github.com/scaife-viewer/scaife-viewer/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 Also join our Slack worksapce at: <https://perseus-slack.us1.eldarioncloud.com/>
 
