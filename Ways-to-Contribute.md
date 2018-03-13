@@ -17,11 +17,11 @@ Separately, if you had experience with Django or Vue.js I18N, we'd love help on 
 
 ## Improved Accessibility
 
-We want to ensure assistive technologies can be used with the site and that there are no exclusive barriers to interacting with the site functionality. We really love help in this area.
+We want to ensure assistive technologies can be used with the site and that there are no exclusive barriers to interacting with the site functionality. We'd really love help in this area.
 
 ## Improved Mobile Capabilities
 
-While much of the site functionality is perfectly usable on smaller devices, there is more work that can be done here. A certain amount of offline capability would be nice in the future.
+While much of the site functionality is perfectly usable on smaller devices, there is more work that can be done here. A certain amount of offline capability would be nice in the future (but that's a big task).
 
 ## Elastic Search
 
