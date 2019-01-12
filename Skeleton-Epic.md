@@ -1,0 +1,15 @@
+Work on this epic is partly being funded by Brill and by the Mellon Foundation.
+
+The main reading page in Scaife currently consists of a *content_body* and collapsible *sidebars* on the left and right, each of which contains various widgets. The *content_body* itself consists of a *passage-heading*, a *version-selection* (if there are multiple versions), and an *overall* div that contains the *pg-left* and *pg-right* pagination regions as well as the main text rendering—either a single text or a *left* and *right* for display of side-by-side versions that are pagination in sync.
+
+However we want to support (in various phases):
+
+* top-bottom display of parallel texts as well as left-right
+* non-synchronised display of multiple texts (which might not be the same works)
+* user control of what widgets are shown (perhaps with multiple widget configurable "widget sets")
+* support for widgets in the main *content_body*, especially for larger content such as syntax trees and images
+
+We want to look at all of this holistically and build a more flexible pane and widget management system.
+
+
+
