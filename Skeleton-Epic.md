@@ -5,11 +5,11 @@ The main reading page in Scaife currently consists of a *content_body* and colla
 However we want to support (in various phases):
 
 * top-bottom display of parallel texts as well as left-right
-* non-synchronised display of multiple texts (which might not be the same works)
-* user control of what widgets are shown (perhaps with multiple widget configurable "widget sets")
+* simultaneous display of texts from multiple works (e.g. a text and a commentary; or a text and a lexicon)
+* ability to toggle on and off pagination synchronisation when looking at versions of the same work 
 * support for widgets in the main *content_body*, especially for larger content such as syntax trees and images
+* user control of what widgets are shown (perhaps with multiple widget configurable "widget sets")
 
 We want to look at all of this holistically and build a more flexible pane and widget management system.
 
-
-
+This page is the beginning of a design discussion about this new "skeleton" system.
