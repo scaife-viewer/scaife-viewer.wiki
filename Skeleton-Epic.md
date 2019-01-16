@@ -13,3 +13,13 @@ However we want to support (in various phases):
 We want to look at all of this holistically and build a more flexible pane and widget management system.
 
 This page is the beginning of a design discussion about this new "skeleton" system.
+
+---
+
+It seems like there are three main types of widgets:
+
+* Content Widgets - the main (or secondary) focus of the reader.  they contain the actual text and may have some controls baked in like the pagination controls.
+* Configuration Widgets - text size, highlight mode, search, etc.  these widgets are all managing various settings/configuration (provides output rather than takes input)
+* Metadata Widgets - provides secondary information (takes input rather than provides output; though could be bi-directional), e.g. morphology of the selected word in the text in a Content Widget
+
+But maybe I'm describing types of components and the panes that contain these widgets only have properties like size/location/open/closed and what widget they contain.
