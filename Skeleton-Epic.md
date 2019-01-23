@@ -23,3 +23,23 @@ It seems like there are three main types of widgets:
 * Metadata Widgets - provides secondary information (takes input rather than provides output; though could be bi-directional), e.g. morphology of the selected word in the text in a Content Widget
 
 But maybe I'm describing types of components and the panes that contain these widgets only have properties like size/location/open/closed and what widget they contain.
+
+---
+
+Terminology:
+
+* **Widget** - the component that gets put into a Placeholder
+* **Placeholder** - can be assigned Widgets
+* **Layout** - defines an arrangement of Placeholders
+
+```
+Skeleton
+	Grid (change dimensions) (duplicates of content type allowed)
+		Placeholder+
+			WidgetWrapper?
+ 				Functionality/ContentType
+	Sidebar{2} (change widget list)  (no duplicates of content type)
+		WidgetWrapper*
+			Extra chrome for sidebar widget
+			Functionality/ContentType
+```
