@@ -2,6 +2,11 @@
 
 - Create a feature/fix branch off of `dev`.  Fixes should branched from `dev` onto a  branch with a `fix/` prefix.
 - Once done, open a PR against `dev` for review by the Scaife Viewer team.
+- If there are special instructions for deploying the feature (e.g., re-index content, add an environment variable, etc), add a `### Deployment Steps` heading to the PR body:
+```
+### Deployment Steps
+- [ ] Set `FOO=bar` env var
+```
 - The Scaife Viewer team will then merge the PR into `dev`, which will auto-deploy the code to a dev server at https://scaife-dev.perseus.org
 
 ## Workflow for merging dev into master via a release PR
