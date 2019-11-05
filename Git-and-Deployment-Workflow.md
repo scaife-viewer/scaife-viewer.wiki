@@ -15,6 +15,7 @@
   - The PR body should reference changes since the last release PR (features and fixes)
   - As part of the PR, the release manager will update the _Recent Changes_ section on the homepage with changes since the last dev --> master release
   - After the release PR has been merged, a GitHub release and tag against `master` will be created in the `YYYY-MM-DD-###` format
+  - Notify @jtauber to send an email to [scaife-viewer.org](https://scaife.perseus.org) subscribers
   - The GH release will have the features/fixes from the PR body
 - Once the merge is complete, `master` is auto-deployed to the production server at https://scaife.perseus.org/
 
