@@ -8,7 +8,7 @@ High-level overview:
 * provision an `n1-standard-96` VM running Docker and the production build of scaife-viewer
   * set `GONDOR_INSTANCE` to `primary` or `dev`
   * ensure PubSub topics are created
-  * ensure logstash-indexer is running
+  * ensure logstash-indexer is running **TODO: run this on a standalone VM next time**
   * update logstash-indexer to the new index
   * run `bin/cloud-indexer`
 * update the ElasticSearch alias to point to the new index
