@@ -13,9 +13,12 @@ When I use the "Text Search" widget to search for "ἄειδε", I see 3 results
 ![image](https://user-images.githubusercontent.com/629062/91231924-c4b72600-e6f3-11ea-9ccb-3481a80db614.png)
 
 
-When I choose the "Lemma" search, I see an error
+When I choose the "Lemma" search, I see no results.
 
-![image](https://user-images.githubusercontent.com/629062/91231952-d0a2e800-e6f3-11ea-9a9c-5c08613dc80c.png)
+When I use search for "ἀείδω", I see 8 results
+
+![image](https://user-images.githubusercontent.com/629062/162271230-dc42ef52-23ce-4af0-b58f-753723a64131.png|width=874)
+
 
 
 When I type "2" into the passage referene, then I go to the second book
