@@ -17,7 +17,7 @@ When I choose the "Lemma" search, I see no results.
 
 When I use search for "ἀείδω", I see 8 results
 
-![image](https://user-images.githubusercontent.com/629062/162271230-dc42ef52-23ce-4af0-b58f-753723a64131.png|width=874)
+<img src="https://user-images.githubusercontent.com/629062/162271230-dc42ef52-23ce-4af0-b58f-753723a64131.png" width=874 />
 
 
 
